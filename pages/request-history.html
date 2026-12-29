@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request history — EcoTrack UG</title>
+    <link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/pages/request-history.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div data-site-nav></div>
+    <main class="page-main page-request-history"><div class="page-container">
+        <header class="page-hero"><h1>Request history</h1><p>Review pickup requests submitted from your resident account.</p></header>
+        <section class="page-panel"><h2>Your requests</h2><div data-pickups="resident" aria-live="polite"></div></section>
+        <section class="page-panel">
+            <h2>Reschedule a missed pickup</h2>
+            <form class="page-form" data-reschedule-form>
+                <label for="reschedule-request">Pickup request
+                    <select id="reschedule-request" name="request_id" data-request-select required></select>
+                </label>
+                <label for="reschedule-time">New pickup date and time
+                    <input id="reschedule-time" name="scheduled_at" type="datetime-local" required>
+                </label>
+                <button class="btn btn-primary" type="submit">Reschedule pickup</button>
+            </form>
+        </section>
+        <div class="page-actions"><a class="btn btn-primary" href="request-pickup.html">Create another request</a></div>
+    </div></main>
+    <script src="../js/auth-api.js"></script><script src="../js/page-app.js"></script>
+</body>
+</html>

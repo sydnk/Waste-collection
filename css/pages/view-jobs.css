@@ -1,0 +1,2 @@
+.page-view-jobs { --page-accent: #2563eb; }
+.page-view-jobs .page-list-item { border-left: 4px solid var(--page-accent); }

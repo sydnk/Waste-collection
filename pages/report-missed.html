@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report a missed pickup — EcoTrack UG</title>
+    <link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/pages/report-missed.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div data-site-nav></div>
+    <main class="page-main page-report-missed"><div class="page-container">
+        <header class="page-hero"><h1>Report a missed pickup</h1><p>Choose your pickup request and record what happened.</p></header>
+        <section class="page-panel">
+            <form class="page-form" data-missed-form>
+                <label for="missed-request">Pickup request
+                    <select id="missed-request" name="request_id" data-request-select required></select>
+                </label>
+                <label for="missed-reason">Reason
+                    <select id="missed-reason" name="reason" required>
+                        <option>Collector did not arrive</option><option>Resident unavailable</option><option>Waste was not ready</option>
+                        <option>No longer needs pickup</option><option>Other</option>
+                    </select>
+                </label>
+                <button class="btn btn-primary" type="submit">Report missed pickup</button>
+            </form>
+            <p class="page-notice">The API marks the request as missed. Rescheduling is available from the request history when allowed.</p>
+        </section>
+    </div></main>
+    <script src="../js/auth-api.js"></script><script src="../js/page-app.js"></script>
+</body>
+</html>

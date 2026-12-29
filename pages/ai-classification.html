@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classify waste photo — EcoTrack UG</title>
+    <link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/pages/ai-classification.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div data-site-nav></div>
+    <main class="page-main page-ai-classification"><div class="page-container">
+        <header class="page-hero"><h1>AI waste classification</h1><p>Upload a clear waste photo. The server runs the bundled nine-label TFLite model and returns its suggested category and confidence.</p></header>
+        <figure class="classification-example"><img src="../assets/images/scanner.png" alt="Illustration of a phone scanning a pile of electronic waste"><figcaption>Example of a camera-based waste scan.</figcaption></figure>
+        <section class="page-panel">
+            <form class="page-form" data-classify-form>
+                <label for="waste-photo">Waste photo (JPEG, PNG, or WebP; maximum 8 MB)
+                    <input id="waste-photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required>
+                </label>
+                <button class="btn btn-primary" type="submit"><i class="fas fa-microchip"></i> Classify photo</button>
+            </form>
+            <div class="page-panel" data-classification-result hidden aria-live="polite"></div>
+            <p class="page-notice">Sign in as a resident before classifying. The model score is a prediction, not a guarantee; review the waste before handling.</p>
+        </section>
+    </div></main>
+    <script src="../js/auth-api.js"></script><script src="../js/page-app.js"></script>
+</body>
+</html>

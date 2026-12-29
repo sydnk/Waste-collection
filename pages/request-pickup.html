@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request waste pickup — EcoTrack UG</title>
+    <link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/pages/request-pickup.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div data-site-nav></div>
+    <main class="page-main page-request-pickup"><div class="page-container">
+        <header class="page-hero"><h1>Request a waste pickup</h1><p>Submit your location, preferred collection time, and waste photo. Sign in as a resident to continue.</p></header>
+        <section class="page-panel">
+            <form class="page-form" data-pickup-form>
+                <label for="waste-category">Waste category
+                    <select id="waste-category" name="waste_category" required>
+                        <option value="organic">Organic</option><option value="plastic">Plastic</option><option value="paper">Paper</option>
+                        <option value="glass">Glass</option><option value="metal">Metal</option><option value="ewaste">E-waste</option>
+                        <option value="mixed">Mixed</option><option value="textile">Textile</option>
+                    </select>
+                </label>
+                <label for="classification-source">How was the category selected?
+                    <select id="classification-source" name="classification_source" required>
+                        <option value="manual">I selected it manually</option><option value="cnn">Use the TFLite prediction</option>
+                    </select>
+                </label>
+                <label for="pickup-photo">Waste photo
+                    <input id="pickup-photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required>
+                </label>
+                <label for="pickup-address">Pickup address
+                    <input id="pickup-address" name="address" maxlength="255" required>
+                </label>
+                <label for="pickup-division">Division
+                    <select id="pickup-division" name="division" required>
+                        <option value="Nakawa">Nakawa</option><option value="Central">Central</option><option value="Kawempe">Kawempe</option>
+                        <option value="Lubaga">Lubaga</option><option value="Makindye">Makindye</option>
+                    </select>
+                </label>
+                <label for="pickup-zone">Parish or zone (optional)
+                    <input id="pickup-zone" name="zone" maxlength="120">
+                </label>
+                <label for="scheduled-at">Preferred pickup date and time
+                    <input id="scheduled-at" name="scheduled_at" type="datetime-local" required>
+                </label>
+                <label for="resident-note">Note for the collector (optional)
+                    <textarea id="resident-note" name="resident_note" maxlength="4000"></textarea>
+                </label>
+                <button class="btn btn-primary" type="submit">Submit pickup request</button>
+            </form>
+            <p class="page-notice">When “Use the TFLite prediction” is selected, the server classifies the uploaded image again and records that prediction.</p>
+        </section>
+    </div></main>
+    <script src="../js/auth-api.js"></script><script src="../js/page-app.js"></script>
+</body>
+</html>

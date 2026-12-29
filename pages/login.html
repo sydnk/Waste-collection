@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in — EcoTrack UG</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/pages/login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div data-site-nav></div>
+    <main class="page-main page-login">
+        <div class="page-container page-auth">
+            <section class="page-panel">
+                <header class="page-hero">
+                    <h1>Welcome back</h1>
+                    <p>Sign in to your EcoTrack account.</p>
+                </header>
+                <form class="page-form" data-login-form>
+                    <label for="identity">Phone number or email
+                        <input id="identity" name="identity" autocomplete="username" required>
+                    </label>
+                    <label for="password">Password
+                        <input id="password" name="password" type="password" autocomplete="current-password" required>
+                    </label>
+                    <label for="role">Account type
+                        <select id="role" name="role" required>
+                            <option value="resident">Resident</option>
+                            <option value="collector">Waste collector</option>
+                            <option value="organization">Organization</option>
+                            <option value="admin">Administrator</option>
+                        </select>
+                    </label>
+                    <button class="btn btn-primary" type="submit">Sign in</button>
+                </form>
+                <p class="page-actions"><a href="forgot-password.html">Forgot password?</a></p>
+                <p class="page-muted">New to EcoTrack? <a href="register.html">Create an account</a>.</p>
+            </section>
+        </div>
+    </main>
+    <script src="../js/auth-api.js"></script>
+    <script src="../js/page-app.js"></script>
+</body>
+</html>

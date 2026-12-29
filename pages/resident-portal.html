@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resident portal — EcoTrack UG</title>
+    <link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/pages/resident-portal.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div data-site-nav></div>
+    <main class="page-main page-resident-portal"><div class="page-container">
+        <header class="page-hero"><h1>Resident portal</h1><p>Manage your waste pickup requests and follow their status.</p></header>
+        <div class="page-actions">
+            <a class="btn btn-primary" href="request-pickup.html">Request a pickup</a>
+            <a class="btn btn-outline" href="ai-classification.html">Classify a photo</a>
+            <a class="btn btn-outline" href="request-history.html">View request history</a>
+            <a class="btn btn-outline" href="report-missed.html">Report a missed pickup</a>
+            <a class="btn btn-outline" href="manage-profile.html">Manage profile</a>
+        </div>
+        <section class="page-panel"><h2>Your pickup requests</h2><div data-pickups="resident" aria-live="polite"></div></section>
+        <section class="page-panel"><h2 class="notification-heading"><img src="../assets/images/notification.jpg" alt="" aria-hidden="true">Notifications</h2><div data-notifications aria-live="polite"></div></section>
+    </div></main>
+    <script src="../js/auth-api.js"></script><script src="../js/page-app.js"></script>
+</body>
+</html>

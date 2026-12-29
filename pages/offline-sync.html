@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline sync — EcoTrack UG</title>
+    <link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/pages/offline-sync.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div data-site-nav></div>
+    <main class="page-main page-offline-sync"><div class="page-container">
+        <header class="page-hero"><h1>Offline status sync</h1><p>Collector status changes made while offline are saved in this browser and can be retried after reconnecting.</p></header>
+        <section class="page-panel">
+            <p class="page-tag" id="network-status">Checking connection…</p>
+            <div data-offline-queue aria-live="polite"></div>
+            <div class="page-actions"><button class="btn btn-primary" type="button" data-sync-queue>Sync queued changes</button></div>
+            <p class="page-status" role="status"></p>
+            <p class="page-notice">The queue is stored on this device only. Keep the same browser profile and sign in as the collector who created the updates before syncing.</p>
+        </section>
+    </div></main>
+    <script src="../js/auth-api.js"></script><script src="../js/page-app.js"></script>
+</body>
+</html>

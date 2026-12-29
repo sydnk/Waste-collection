@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KCCA oversight — EcoTrack UG</title>
+    <link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/pages/kcca-oversight.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div data-site-nav></div>
+    <main class="page-main page-kcca-oversight"><div class="page-container">
+        <header class="page-hero"><h1>KCCA oversight</h1><p>Administrator-only account review, classification audit, and collection reporting.</p></header>
+        <div class="page-actions">
+            <a class="btn btn-outline" href="ai-audit.html">AI audit</a>
+            <a class="btn btn-outline" href="collection-records.html">Collection records</a>
+            <a class="btn btn-outline" href="manage-profile.html">Manage profile</a>
+        </div>
+        <section class="page-panel"><h2>Service summary</h2><div data-admin-summary aria-live="polite"></div></section>
+        <section class="page-panel"><h2>Pending collector and organization accounts</h2><div data-admin-users data-approval-status="pending" aria-live="polite"></div></section>
+        <p class="page-notice">Sign in with an administrator account. Create the first admin using the documented backend command; public registration cannot create admins.</p>
+    </div></main>
+    <script src="../js/auth-api.js"></script><script src="../js/page-app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+.page-collector-app { --page-accent: #2563eb; }
+.page-collector-app .page-list-item { border-left: 4px solid var(--page-accent); }

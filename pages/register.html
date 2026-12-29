@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create account — EcoTrack UG</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/pages/register.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div data-site-nav></div>
+    <main class="page-main page-register">
+        <div class="page-container page-auth">
+            <section class="page-panel">
+                <header class="page-hero">
+                    <h1>Create an account</h1>
+                    <p>Resident accounts are active after registration. Collector and organization accounts require administrator approval.</p>
+                </header>
+                <form class="page-form" data-register-form>
+                    <label for="full-name">Full name
+                        <input id="full-name" name="full_name" autocomplete="name" minlength="2" maxlength="120" required>
+                    </label>
+                    <label for="phone">Phone number
+                        <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+256 7XX XXX XXX" required>
+                    </label>
+                    <label for="email">Email address <span data-email-hint>(optional for residents and collectors)</span>
+                        <input id="email" name="email" type="email" autocomplete="email">
+                    </label>
+                    <label for="new-password">Password (at least 12 characters)
+                        <input id="new-password" name="password" type="password" autocomplete="new-password" minlength="12" maxlength="128" required>
+                    </label>
+                    <label for="account-role">Account type
+                        <select id="account-role" name="role" required>
+                            <option value="resident">Resident</option>
+                            <option value="collector">Waste collector</option>
+                            <option value="organization">Organization</option>
+                        </select>
+                    </label>
+                    <section class="page-role-fields" data-role-extra="resident" aria-label="Resident details">
+                        <h2>Resident details</h2>
+                        <p>Choose where you live so pickup requests go to the right team.</p>
+                        <div class="page-grid">
+                            <label for="resident-division">Division
+                                <select id="resident-division" name="division" required>
+                                    <option value="">Choose a division</option>
+                                    <option>Nakawa</option><option>Central</option><option>Kawempe</option>
+                                    <option>Lubaga</option><option>Makindye</option>
+                                </select>
+                            </label>
+                            <label for="resident-zone">Parish or zone (optional)
+                                <input id="resident-zone" name="zone" maxlength="120">
+                            </label>
+                        </div>
+                    </section>
+                    <section class="page-role-fields" data-role-extra="collector" aria-label="Waste collector details" hidden>
+                        <h2>Collector details</h2>
+                        <p>Tell us your service area and the vehicle you use for collections.</p>
+                        <div class="page-grid">
+                            <label for="collector-division">Division
+                                <select id="collector-division" name="division" required>
+                                    <option value="">Choose a division</option>
+                                    <option>Nakawa</option><option>Central</option><option>Kawempe</option>
+                                    <option>Lubaga</option><option>Makindye</option>
+                                </select>
+                            </label>
+                            <label for="collector-zone">Parish or zone (optional)
+                                <input id="collector-zone" name="zone" maxlength="120">
+                            </label>
+                        </div>
+                        <label for="cooperative-name">Cooperative (optional)
+                            <input id="cooperative-name" name="cooperative_name" maxlength="160">
+                        </label>
+                        <label for="vehicle-type">Vehicle type (optional)
+                            <select id="vehicle-type" name="vehicle_type">
+                                <option value="">Choose a vehicle</option>
+                                <option>Truck</option><option>Pickup truck</option>
+                                <option>Tricycle</option><option>Motorcycle</option><option>Other</option>
+                            </select>
+                        </label>
+                    </section>
+                    <section class="page-role-fields" data-role-extra="organization" aria-label="Organization details" hidden>
+                        <h2>Organization details</h2>
+                        <p>Request organizational access for reporting and oversight.</p>
+                        <label for="organization-name">Organization name
+                            <input id="organization-name" name="organization_name" maxlength="160" required>
+                        </label>
+                        <label for="job-title">Job title (optional)
+                            <input id="job-title" name="job_title" maxlength="120">
+                        </label>
+                        <label for="access-reason">Reason for access
+                            <textarea id="access-reason" name="access_reason" maxlength="4000" required></textarea>
+                        </label>
+                    </section>
+                    <button class="btn btn-primary" type="submit">Create account</button>
+                </form>
+                <p class="page-muted">Already registered? <a href="login.html">Sign in</a>.</p>
+            </section>
+        </div>
+    </main>
+    <script src="../js/auth-api.js"></script>
+    <script src="../js/page-app.js"></script>
+</body>
+</html>

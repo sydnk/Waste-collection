@@ -1,0 +1,5 @@
+.page-ai-classification { --page-accent: #7c3aed; }
+.page-ai-classification .page-panel { align-content: start; }
+.classification-example { margin: 20px 0 24px; overflow: hidden; border-radius: var(--radius-lg); background: #f1f5f9; }
+.classification-example img { display: block; width: 100%; max-height: 460px; object-fit: contain; }
+.classification-example figcaption { padding: 10px 16px; color: var(--text-light); font-size: .9rem; }

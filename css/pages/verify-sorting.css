@@ -1,0 +1,2 @@
+.page-verify-sorting { --page-accent: #d97706; }
+.page-verify-sorting .page-list-item { border-left: 4px solid var(--page-accent); }

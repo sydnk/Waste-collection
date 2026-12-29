@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI and sorting guidance — EcoTrack UG</title>
+    <link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/pages/ai-guidance.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div data-site-nav></div>
+    <main class="page-main page-ai-guidance"><div class="page-container">
+        <header class="page-hero"><h1>AI and sorting guidance</h1><p>The bundled model suggests one of nine labels, which are mapped to EcoTrack waste categories.</p></header>
+        <section class="page-grid">
+            <article class="page-panel"><h2>Model labels and categories</h2><ul class="page-list">
+                <li class="page-list-item"><strong>Cardboard, Paper</strong><span>Paper</span></li>
+                <li class="page-list-item"><strong>Food Organics, Vegetation</strong><span>Organic</span></li>
+                <li class="page-list-item"><strong>Glass</strong><span>Glass</span></li>
+                <li class="page-list-item"><strong>Metal</strong><span>Metal</span></li>
+                <li class="page-list-item"><strong>Plastic</strong><span>Plastic</span></li>
+                <li class="page-list-item"><strong>Textile Trash</strong><span>Textile</span></li>
+                <li class="page-list-item"><strong>Miscellaneous Trash</strong><span>Mixed</span></li>
+            </ul></article>
+            <article class="page-panel"><h2>Use predictions carefully</h2><p>The model returns its most likely label and softmax score. The score is not a calibrated guarantee of accuracy. Review the waste and follow local handling rules, especially for hazardous or unknown materials.</p><div class="page-actions"><a class="btn btn-primary" href="ai-classification.html">Classify a photo</a><a class="btn btn-outline" href="sorting-instructions.html">Sorting instructions</a></div></article>
+        </section>
+    </div></main>
+    <script src="../js/auth-api.js"></script><script src="../js/page-app.js"></script>
+</body>
+</html>

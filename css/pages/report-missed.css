@@ -1,0 +1,2 @@
+.page-report-missed { --page-accent: #dc2626; }
+.page-report-missed .page-notice { border-left-color: var(--danger); }

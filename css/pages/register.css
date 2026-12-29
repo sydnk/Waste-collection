@@ -1,0 +1,2 @@
+.page-register { --page-accent: #059669; }
+.page-register .page-panel { box-shadow: var(--shadow-xl); }

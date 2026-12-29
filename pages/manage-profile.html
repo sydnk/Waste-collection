@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage profile — EcoTrack UG</title>
+    <link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/pages/manage-profile.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div data-site-nav></div>
+    <main class="page-main page-manage-profile"><div class="page-container">
+        <header class="page-hero"><h1>Manage profile</h1><p>Update your contact and location details. Your role and account approval state cannot be changed here.</p></header>
+        <section class="page-panel" data-profile>
+            <p data-profile-summary>Loading profile…</p>
+            <form class="page-form" data-profile-form>
+                <label for="profile-name">Full name<input id="profile-name" name="full_name" minlength="2" maxlength="120" required></label>
+                <label for="profile-phone">Phone<input id="profile-phone" name="phone" type="tel" required></label>
+                <label for="profile-email">Email<input id="profile-email" name="email" type="email"></label>
+                <label for="profile-division">Division<input id="profile-division" name="division" maxlength="32"></label>
+                <label for="profile-zone">Parish or zone<input id="profile-zone" name="zone" maxlength="120"></label>
+                <label for="profile-role">Role<input id="profile-role" name="role" readonly></label>
+                <label for="profile-approval">Approval status<input id="profile-approval" name="approval_status" readonly></label>
+                <button class="btn btn-primary" type="submit">Save profile</button>
+            </form>
+        </section>
+    </div></main>
+    <script src="../js/auth-api.js"></script><script src="../js/page-app.js"></script>
+</body>
+</html>

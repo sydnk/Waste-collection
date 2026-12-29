@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attach a waste photo — EcoTrack UG</title>
+    <link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/pages/attach-waste-photo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div data-site-nav></div>
+    <main class="page-main page-attach-waste-photo"><div class="page-container">
+        <header class="page-hero"><h1>Attach a waste photo</h1><p>Get a model suggestion before starting a pickup request.</p></header>
+        <section class="page-panel">
+            <form class="page-form" data-classify-form>
+                <label for="attach-photo">Choose a waste photo
+                    <input id="attach-photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required>
+                </label>
+                <button class="btn btn-primary" type="submit">Classify photo</button>
+            </form>
+            <div class="page-panel" data-classification-result hidden aria-live="polite"></div>
+            <div class="page-actions"><a class="btn btn-outline" href="request-pickup.html">Continue to pickup request</a></div>
+            <p class="page-notice">The photo is classified by the API. You must upload it again on the pickup form so it can be attached to the request.</p>
+        </section>
+    </div></main>
+    <script src="../js/auth-api.js"></script><script src="../js/page-app.js"></script>
+</body>
+</html>

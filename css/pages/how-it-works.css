@@ -1,0 +1,5 @@
+.page-how-it-works { --page-accent: #2563eb; }
+.page-how-it-works .page-tag { min-width: 42px; justify-content: center; }
+.recycling-overview { max-width: 760px; margin: 42px auto 0; overflow: hidden; border-radius: var(--radius-lg); background: var(--white); box-shadow: var(--shadow-lg); }
+.recycling-overview img { display: block; width: 100%; height: auto; }
+.recycling-overview figcaption { padding: 14px 18px; color: var(--text-light); }

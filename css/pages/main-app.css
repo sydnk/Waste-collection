@@ -1,0 +1,2 @@
+.page-main-app { --page-accent: #059669; }
+.page-main-app .page-grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
